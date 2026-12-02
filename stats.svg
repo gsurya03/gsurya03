@@ -364,8 +364,8 @@ text{fill:#e6edf3}.mut{fill:#8b949e}.bg{fill:#0d1117;stroke:#30363d}
 <rect x="718" y="148" width="11" height="11" rx="2" class="l0"/>
 <rect x="718" y="162" width="11" height="11" rx="2" class="l0"/>
 <rect x="718" y="176" width="11" height="11" rx="2" class="l0"/>
-<rect x="718" y="190" width="11" height="11" rx="2" class="l1"/>
-<rect x="718" y="204" width="11" height="11" rx="2" class="l3"/>
+<rect x="718" y="190" width="11" height="11" rx="2" class="l2"/>
+<rect x="718" y="204" width="11" height="11" rx="2" class="l2"/>
 <rect x="732" y="120" width="11" height="11" rx="2" class="l0"/>
 <rect x="732" y="134" width="11" height="11" rx="2" class="l0"/>
 <rect x="732" y="148" width="11" height="11" rx="2" class="l0"/>
@@ -378,11 +378,12 @@ text{fill:#e6edf3}.mut{fill:#8b949e}.bg{fill:#0d1117;stroke:#30363d}
 <rect x="746" y="148" width="11" height="11" rx="2" class="l0"/>
 <rect x="746" y="162" width="11" height="11" rx="2" class="l0"/>
 <rect x="746" y="176" width="11" height="11" rx="2" class="l0"/>
-<rect x="746" y="190" width="11" height="11" rx="2" class="l0"/>
+<rect x="746" y="190" width="11" height="11" rx="2" class="l1"/>
 <rect x="746" y="204" width="11" height="11" rx="2" class="l1"/>
 <rect x="760" y="120" width="11" height="11" rx="2" class="l0"/>
 <rect x="760" y="134" width="11" height="11" rx="2" class="l0"/>
 <rect x="760" y="148" width="11" height="11" rx="2" class="l0"/>
+<rect x="760" y="162" width="11" height="11" rx="2" class="l0"/>
 <text x="32" y="252" font-size="12" class="mut">languages · all repositories</text>
 <rect x="32.0" y="264" width="611.8" height="8" fill="#3b82f6"/>
 <rect x="643.8" y="264" width="65.9" height="8" fill="#22c55e"/>
