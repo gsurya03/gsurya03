@@ -10,7 +10,7 @@ text{fill:#e6edf3}.mut{fill:#8b949e}.bg{fill:#0d1117;stroke:#30363d}
 <rect x=".5" y=".5" width="799" height="347" rx="12" class="bg"/>
 <text x="32.0" y="62" font-size="28" font-weight="600">56</text>
 <text x="32.0" y="82" font-size="12" class="mut">total commits</text>
-<text x="216.0" y="62" font-size="28" font-weight="600">63</text>
+<text x="216.0" y="62" font-size="28" font-weight="600">64</text>
 <text x="216.0" y="82" font-size="12" class="mut">contributions this year</text>
 <text x="400.0" y="62" font-size="28" font-weight="600">7</text>
 <text x="400.0" y="82" font-size="12" class="mut">repositories</text>
@@ -380,7 +380,7 @@ text{fill:#e6edf3}.mut{fill:#8b949e}.bg{fill:#0d1117;stroke:#30363d}
 <rect x="746" y="176" width="11" height="11" rx="2" class="l0"/>
 <rect x="746" y="190" width="11" height="11" rx="2" class="l0"/>
 <rect x="746" y="204" width="11" height="11" rx="2" class="l0"/>
-<rect x="760" y="120" width="11" height="11" rx="2" class="l0"/>
+<rect x="760" y="120" width="11" height="11" rx="2" class="l1"/>
 <text x="32" y="252" font-size="12" class="mut">languages · all repositories</text>
 <rect x="32.0" y="264" width="388.7" height="8" fill="#3b82f6"/>
 <rect x="420.7" y="264" width="164.4" height="8" fill="#22c55e"/>
